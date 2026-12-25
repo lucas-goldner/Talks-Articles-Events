@@ -3,6 +3,10 @@ All of my talks given at conferences and meetups
 
 | Event            | Talk Title                | Link to Recording                     | Link to Repo                        | Language                            |
 |------------------|---------------------------|---------------------------------------|-------------------------------------|-------------------------------------|
+| [DevFest Tokyo 2026](https://df26.gdgs.jp/tokyo/sessions/development-of-flutter-android/) | Flutter × AIで3Dゲーム開発！Flutter Sceneで約2週間でリリース可能なアプリを作る方法 | No Recording | No Repo | Japanese |
+| [GDG Greater Kwansai: Flutterを学んで、AIと一緒にアプリを作ってみよう！](https://gdg.community.dev/events/details/google-gdg-greater-kwansai-presents-flutterwoxue-nde-aitoyi-xu-niapuriwozuo-tsutemiyou/) | はじめての Flutter ― 1つのコードで、すべての画面を描く | No Recording | [Repo](https://github.com/lucas-goldner/flutter-intro-talk) | Japanese |
+| [FlutterKaigi 2026](https://2026.flutterkaigi.jp/) | 「それ、Flutterで作れるの？」― Fragment Shaderで魅せるUIを実現する | [Recording](https://www.youtube.com/watch?v=uTVXLzmyVY8) | No Repo | Japanese |
+| [DevFest Kansai 2026](https://df26.gdgs.jp/kansai/sessions/lucas-goldner/) | Flutterは3Dゲームを作れるのか？ Flutter Scene × AIで挑戦 | No Recording | No Repo | Japanese |
 | [岡山Open Seminar 2026](https://okayama.open-seminar.org/detail/?speaker=lucas) | Technology Didn’t Change My Life. People Did. — How Flutter Opened Up My World | No Recording | No Repo | Japanese |
 | [iOSDC Japan 2026](https://fortee.jp/iosdc-japan-2026/proposal/db0b002a-ed2b-47e8-b798-3b8f8bcc4007) | Calls don't end when they connect - The back end of call functionality with CallKit | [Recording](https://www.youtube.com/watch?v=80gZUU83COk) | No Repo | Japanese |
 | [Google I/O Extended Kwansai 2026](https://gdgkwansai.connpass.com/event/391029/) | Beyond the Keynote — Google I/O 2026: Hands-on with the Latest Flutter Information | No Recording | No Repo | Japanese |
@@ -35,6 +39,9 @@ Articles I have written or contributed to
 
 | Title | Platform(s) | Language |
 | --- | --- | --- |
+| 大和牛のすき焼きを一枚も焦がさずに出す方法 — MobAI × MCP で QA が「異常なし」しか返ってこなくなった話 | [Qiita](https://qiita.com/LucasGoldner/items/7337092e7bb4bd6f41ad) <br> [Zenn](https://zenn.dev/lucasgoldner/articles/7ba27247ea3456) | Japanese |
+| Building a City #4: The Signage & City Services | [はてな](https://tech.youtrust.co.jp/entry/app-architecture-4) | Japanese |
+| Building a City #3: The Interiors | [はてな](https://tech.youtrust.co.jp/entry/app-architecture-3) | Japanese |
 | Building a City #2: The Storefronts | [はてな](https://tech.youtrust.co.jp/entry/app-architecture-2) | Japanese |
 | Before Technology, There Were People — A Talk at Open Seminar 2026 @ Okayama | [はてな](https://tech.youtrust.co.jp/entry/open-seminar-okayama) | Japanese |
 | My First Presentation at iOSDC Japan 2026: A Flutter Engineer's Perspective on Cross-Platform Development | [はてな](https://tech.youtrust.co.jp/entry/iosdc-2026) | Japanese |
@@ -68,6 +75,7 @@ Events I organized or contributed to the organisation
 
 | Title | Link(s) |
 | --- | --- |
+| DevFest GDGoC Japan Hackathon 2026 (Judge) | [connpass](https://gdsc-jp.connpass.com/event/409195/) |
 | GDGoC Japan Hackathon 2026 (Judge) | [connpass](https://gdsc-jp.connpass.com/event/378883/) |
 | Tokyo Flutter Hackathon 2025 (Jury) | [connpass](https://tokyo-flutter-hackathon.connpass.com/event/368402/) |
 | Flutter Tokyo #9 | [connpass](https://flutter-jp.connpass.com/event/359088/) |
