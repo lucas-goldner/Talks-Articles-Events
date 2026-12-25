@@ -3,6 +3,7 @@ All of my talks given at conferences and meetups
 
 | Event            | Talk Title                | Link to Recording                     | Link to Repo                        | Language                            |
 |------------------|---------------------------|---------------------------------------|-------------------------------------|-------------------------------------|
+| ピヨピヨ会 | FlutterからiOSネイティブを呼ぶハンズオン：MethodChannel → Pigeon → FFIgen | No Recording | [Repo](https://github.com/lucas-goldner/ffigen-handson) | Japanese |
 | [DevFest Tokyo 2026](https://df26.gdgs.jp/tokyo/sessions/development-of-flutter-android/) | Flutter × AIで3Dゲーム開発！Flutter Sceneで約2週間でリリース可能なアプリを作る方法 | No Recording | No Repo | Japanese |
 | [GDG Greater Kwansai: Flutterを学んで、AIと一緒にアプリを作ってみよう！](https://gdg.community.dev/events/details/google-gdg-greater-kwansai-presents-flutterwoxue-nde-aitoyi-xu-niapuriwozuo-tsutemiyou/) | はじめての Flutter ― 1つのコードで、すべての画面を描く | No Recording | [Repo](https://github.com/lucas-goldner/flutter-intro-talk) | Japanese |
 | [FlutterKaigi 2026](https://2026.flutterkaigi.jp/) | 「それ、Flutterで作れるの？」― Fragment Shaderで魅せるUIを実現する | [Recording](https://www.youtube.com/watch?v=uTVXLzmyVY8) | No Repo | Japanese |
@@ -93,6 +94,7 @@ Events I organized or contributed to the organisation
 
 | Project | Link(s) | Status | 
 | --- | --- | --- |
+| Flutter Golden Components | [GitHub](https://github.com/lucas-goldner/flutter-golden-components) <br> [Gallery](https://flutter-golden-components.vercel.app/) | Usable |
 | Flutter AirPods | [pub.dev](https://pub.dev/packages/flutter_airpods) | Production |
 | Grayscale Filter |  [pub.dev](https://pub.dev/packages/grayscale_filter) | Usabale |
 | Resizer | [pub.dev](https://pub.dev/packages/resizer) | WIP |
